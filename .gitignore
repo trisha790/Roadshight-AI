@@ -8,3 +8,8 @@ archive-2/
 dataset/
 datasets/
 runs/
+train/
+valid/
+test/
+CV Project.zip
+yolo11n.pt
