@@ -1,83 +1,139 @@
-# RoadSight AI – Intelligent Road Damage Detection System
+# 🚧 RoadSight AI – Intelligent Road Damage Detection
 
-## Overview
-RoadSight AI is a computer vision-based road inspection system designed to detect potholes in road images and videos using deep learning.
+An AI-powered road damage detection and severity analysis system built using **Python, YOLO, OpenCV, and Streamlit**.
 
-The project uses a trained YOLO11 model to identify potholes and OpenCV for image processing and visual analysis. It also provides an interactive Streamlit dashboard for viewing detection results and inspection statistics.
+RoadSight AI detects potholes in road images and videos, helping identify damaged road surfaces and assess their severity through computer vision.
 
-## Features
-- Pothole detection using YOLO11
-- Image-based road inspection
-- Batch image inspection
-- Video-based inspection
-- OpenCV image preprocessing and contour analysis
-- Visual severity estimation
-- Pothole heatmap visualization
-- Inspection history and analytics
-- Downloadable inspection reports
+## 📌 Project Overview
 
-## Technology Stack
-- Python
-- YOLO11 (Ultralytics)
-- PyTorch
-- OpenCV
-- Streamlit
-- NumPy
-- Pandas
-- Matplotlib / Plotly
-- ReportLab
+RoadSight AI uses a custom-trained YOLO object detection model to identify potholes and analyze road damage.
 
-## Dataset
-The model was trained using a Roboflow-exported pothole detection dataset.
+The application provides an interactive Streamlit dashboard where users can upload road images or videos for automated pothole detection and severity analysis.
 
-- Training images: 3,345
-- Validation images: 397
-- Testing images: 198
-- Total images: 3,940
-- Classes: 1
-- Detection class: Pothole
-- Total annotated bounding boxes: 10,111
+## ✨ Key Features
 
-The dataset contains images and corresponding YOLO-format annotations.
+- **Pothole Detection:** Detects potholes using a custom-trained YOLO model.
+- **Image Analysis:** Processes uploaded road images.
+- **Video Analysis:** Detects road damage in video footage.
+- **Severity Analysis:** Evaluates detected potholes based on damage characteristics.
+- **Visual Results:** Displays detection results with bounding boxes.
+- **Interactive Dashboard:** User-friendly interface built with Streamlit.
+- **Report Generation:** Generates detection reports.
 
-## Model
-The project uses a custom-trained YOLO11 model. The trained weights are saved as `best.pt`.
+## 🛠️ Technologies Used
 
-## How to Run
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| YOLO | Object detection |
+| OpenCV | Image and video processing |
+| Streamlit | Interactive dashboard |
+| NumPy | Numerical operations |
+| PyTorch | Deep learning framework |
 
-1. Clone this repository:
+## 📊 Model Performance
 
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
+The custom-trained YOLO model achieved the following evaluation results:
 
-2. Navigate to the project folder:
+| Metric | Score |
+|---|---:|
+| Precision | 78.79% |
+| Recall | 77.23% |
+| mAP@50 | 85.24% |
+| mAP@50-95 | 53.74% |
 
-   ```bash
-   cd "Roadsight AI"
-   ```
+## 📂 Project Structure
 
-3. Create and activate a virtual environment:
+```text
+RoadSight-AI/
+│
+├── app.py
+├── detection.py
+├── severity.py
+├── vision_utils.py
+├── report_generator.py
+├── evaluate.py
+├── train.py
+├── requirements.txt
+├── data.yaml
+├── README.md
+│
+└── runs/
+    └── detect/
+        └── runs/
+            └── roadsight_training/
+                └── weights/
+                    └── best.pt
+```
 
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate
-   ```
+## ⚙️ Installation and Setup
 
-4. Install the dependencies:
+### 1. Clone the repository
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+git clone https://github.com/trisha790/Roadshight-AI.git
+```
 
-5. Run the application:
+### 2. Navigate to the project directory
 
-   ```bash
-   streamlit run app.py
-   ```
+```bash
+cd Roadshight-AI
+```
 
-## Important Note
-The current model is trained to detect potholes only. Visual severity is an image-based estimate and should not be treated as a professional road engineering assessment.
+### 3. Create a virtual environment
 
-## Project Objective
-To demonstrate how deep learning and computer vision can support automated road inspection and help identify visible pothole damage.
+```bash
+python -m venv venv
+```
+
+Activate it:
+
+**Mac/Linux**
+```bash
+source venv/bin/activate
+```
+
+**Windows**
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the application
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser.
+
+## 🤖 Trained Model
+
+The project uses custom-trained YOLO weights stored in:
+
+```text
+runs/detect/runs/roadsight_training/weights/best.pt
+```
+
+The training dataset is not included in this repository because of its large size.
+
+## 🎯 Objective
+
+The main objective of RoadSight AI is to demonstrate how computer vision and deep learning can assist in identifying road damage and support smarter road inspection and maintenance.
+
+## 👩‍💻 Developer
+
+**Trisha Patel**
+
+B.Tech – Computer Science Engineering (AI & ML)
+
+GitHub: [@trisha790](https://github.com/trisha790)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
